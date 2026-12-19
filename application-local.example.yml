@@ -1,0 +1,7 @@
+# 首次使用时复制为 application-local.yml，再填写本机的数据库配置。
+# application-local.yml 被 Git 忽略，请只在本机保存真实密码。
+spring:
+  datasource:
+    username: root
+    password: ""
+ip: localhost

@@ -1,3 +1,4 @@
+# Build output and editor settings
 target/
 .idea/
 .vscode/
@@ -9,9 +10,14 @@ target/
 *.rar
 *.zip
 *.7z
-.env
-.env.*
-!.env.example
+
+# Local credentials: these rules also match files in subdirectories
 application-local.yml
 application-local.yaml
+.env
+.env.*
+!application-local.example.yml
+!.env.example
+
+# Runtime uploads; original tracked resources remain versioned
 files/
