@@ -1,0 +1,17 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+*.class
+*.jar
+*.war
+*.rar
+*.zip
+*.7z
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+files/
